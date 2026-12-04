@@ -84,7 +84,7 @@ export default function ClientAuthModal({
             <img
               src="/images/logo.jpg"
               alt="INGENIUM MOBILE"
-              className="w-10 h-10 rounded-full object-cover border border-white/30 shadow"
+              className="w-11 h-11 rounded-xl object-cover border border-cyan-300/30 shadow"
             />
             <div>
               <h3 className="font-bold text-base">Datos de Contacto</h3>

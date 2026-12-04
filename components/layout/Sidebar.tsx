@@ -66,7 +66,7 @@ export default function Sidebar() {
           <img
             src="/images/logo.jpg"
             alt="INGENIUM MOBILE"
-            className="w-7 h-7 rounded-full object-cover border border-white/30 shadow-md shrink-0"
+            className="w-8 h-8 rounded-xl object-cover border border-cyan-300/30 shadow-md shrink-0"
           />
           <div className="min-w-0">
             <p className="font-black text-[11px] leading-tight text-white truncate">INGENIUM POS</p>

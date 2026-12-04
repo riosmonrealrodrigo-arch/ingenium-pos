@@ -120,11 +120,11 @@ export default function LoginPage() {
         {/* Brand Logo & Header */}
         <div className="flex flex-col items-center mb-6 text-center">
           <Link href="/" className="group mb-3 relative">
-            <div className="absolute -inset-1.5 bg-gradient-to-r from-blue-500 to-amber-400 rounded-full blur opacity-75 group-hover:opacity-100 transition duration-300"></div>
+            <div className="absolute -inset-1.5 bg-gradient-to-r from-cyan-400 to-indigo-500 rounded-2xl blur opacity-75 group-hover:opacity-100 transition duration-300"></div>
             <img
               src="/images/logo.jpg"
               alt="INGENIUM MOBILE"
-              className="relative w-20 h-20 rounded-full object-cover border-2 border-white/30 shadow-2xl"
+              className="relative w-20 h-20 rounded-2xl object-cover border-2 border-cyan-300/30 shadow-2xl"
             />
           </Link>
           <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blue-500/20 text-blue-300 text-xs font-bold border border-blue-400/30 mb-2">

@@ -107,11 +107,11 @@ export default function WelcomeScreen({
         <div className="text-center relative z-10 flex flex-col items-center">
           {/* Logo Showcase */}
           <div className="relative mb-3 group">
-            <div className="absolute -inset-1.5 bg-gradient-to-r from-[#2563eb] to-[#f59e0b] rounded-full blur opacity-75 group-hover:opacity-100 transition duration-1000 group-hover:duration-200 animate-tilt"></div>
+            <div className="absolute -inset-1.5 bg-gradient-to-r from-cyan-400 to-indigo-500 rounded-3xl blur opacity-75 group-hover:opacity-100 transition duration-1000 group-hover:duration-200 animate-tilt"></div>
             <img
               src="/images/logo.jpg"
               alt="INGENIUM MOBILE"
-              className="relative w-24 h-24 sm:w-28 sm:h-28 rounded-full object-cover border-4 border-[#1e3a5f] shadow-2xl"
+              className="relative w-24 h-24 sm:w-28 sm:h-28 rounded-3xl object-cover border-2 border-cyan-300/40 shadow-2xl"
             />
           </div>
 

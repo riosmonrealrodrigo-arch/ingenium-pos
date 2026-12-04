@@ -58,17 +58,17 @@ export default function AnimatedIntroLoader() {
         {/* Animated Brand Logo with Spinning Ring */}
         <div className="relative mb-6">
           {/* Glowing rotating ring */}
-          <div className="absolute -inset-3 rounded-full border-2 border-dashed border-amber-400/50 animate-spin" style={{ animationDuration: '6s' }} />
-          <div className="absolute -inset-1 rounded-full bg-gradient-to-r from-blue-500 to-amber-400 blur-md opacity-70 animate-pulse" />
+          <div className="absolute -inset-5 rounded-full border-2 border-dashed border-cyan-400/40 animate-spin" style={{ animationDuration: '6s' }} />
+          <div className="absolute -inset-1.5 rounded-2xl bg-gradient-to-r from-cyan-400 via-blue-500 to-purple-500 blur-md opacity-75 animate-pulse" />
           
           <img
             src="/images/logo.jpg"
             alt="INGENIUM MOBILE"
-            className="relative w-24 h-24 rounded-full object-cover border-2 border-white/40 shadow-2xl"
+            className="relative w-24 h-24 rounded-2xl object-cover border-2 border-cyan-300/40 shadow-2xl"
           />
 
           {/* Cute mini robot badge */}
-          <div className="absolute -bottom-1 -right-1 w-8 h-8 rounded-full bg-gradient-to-tr from-emerald-500 to-teal-400 border-2 border-[#0d1b2a] flex items-center justify-center shadow-lg animate-bounce">
+          <div className="absolute -bottom-2 -right-2 w-8 h-8 rounded-full bg-gradient-to-tr from-emerald-500 to-teal-400 border-2 border-[#0d1b2a] flex items-center justify-center shadow-lg animate-bounce">
             <svg className="w-5 h-5 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
               <rect x="5" y="7" width="14" height="12" rx="3" fill="#065f46" />
               <line x1="12" y1="3" x2="12" y2="7" />

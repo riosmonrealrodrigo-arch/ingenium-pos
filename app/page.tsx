@@ -57,11 +57,11 @@ export default function WelcomeHomePage() {
           {/* Logo & Brand Name */}
           <Link href="/" className="flex items-center gap-2 sm:gap-3.5 group min-w-0">
             <div className="relative shrink-0">
-              <div className="absolute -inset-1 bg-gradient-to-r from-blue-500 to-amber-400 rounded-full blur-xs opacity-80 group-hover:opacity-100 transition duration-300"></div>
+              <div className="absolute -inset-1 bg-gradient-to-r from-cyan-400 to-indigo-500 rounded-xl blur-xs opacity-75 group-hover:opacity-100 transition duration-300"></div>
               <img
                 src="/images/logo.jpg"
                 alt="INGENIUM MOBILE"
-                className="relative w-9 h-9 sm:w-12 sm:h-12 rounded-full object-cover border-2 border-white/30 shadow-lg"
+                className="relative w-10 h-10 sm:w-12 sm:h-12 rounded-xl object-cover border border-cyan-300/30 shadow-lg"
               />
             </div>
             <div className="min-w-0">

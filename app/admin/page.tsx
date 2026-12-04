@@ -82,9 +82,9 @@ export default function AdminDirectAccessPage() {
             <img
               src="/images/logo.jpg"
               alt="INGENIUM MOBILE"
-              className="w-20 h-20 rounded-full object-cover border-3 border-amber-400 shadow-xl mx-auto"
+              className="w-20 h-20 rounded-2xl object-cover border-2 border-cyan-400/60 shadow-xl mx-auto"
             />
-            <span className="absolute bottom-0 right-0 w-5 h-5 bg-emerald-500 border-2 border-[#1e3a5f] rounded-full flex items-center justify-center text-[10px] text-white">
+            <span className="absolute -bottom-1 -right-1 w-5 h-5 bg-emerald-500 border-2 border-[#1e3a5f] rounded-full flex items-center justify-center text-[10px] text-white">
               ✓
             </span>
           </div>

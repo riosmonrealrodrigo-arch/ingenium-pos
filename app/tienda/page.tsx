@@ -304,7 +304,7 @@ export default function TiendaPage() {
             <img
               src="/images/logo.jpg"
               alt="INGENIUM MOBILE"
-              className="w-9 h-9 sm:w-10 sm:h-10 rounded-full object-cover shadow-xs border border-white/20 group-hover:scale-105 transition"
+              className="w-9 h-9 sm:w-11 sm:h-11 rounded-xl object-cover shadow-xs border border-cyan-400/30 group-hover:scale-105 transition"
             />
             <div>
               <div className="flex items-center gap-1.5">
