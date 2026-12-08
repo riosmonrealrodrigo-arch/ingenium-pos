@@ -61,6 +61,8 @@ export default function WelcomeHomePage() {
               <img
                 src="/images/logo.jpg"
                 alt="INGENIUM MOBILE"
+                width={48}
+                height={48}
                 className="relative w-10 h-10 sm:w-12 sm:h-12 rounded-xl object-cover border border-cyan-300/30 shadow-lg"
               />
             </div>
@@ -238,6 +240,8 @@ export default function WelcomeHomePage() {
                     <img
                       src="/images/logo.jpg"
                       alt="INGENIUM MOBILE"
+                      width={64}
+                      height={64}
                       className="w-11 h-11 sm:w-16 sm:h-16 rounded-xl sm:rounded-2xl object-cover border-2 border-white/20 shadow-lg shrink-0"
                     />
                     <div className="min-w-0">

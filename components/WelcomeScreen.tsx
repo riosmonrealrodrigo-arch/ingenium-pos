@@ -111,6 +111,8 @@ export default function WelcomeScreen({
             <img
               src="/images/logo.jpg"
               alt="INGENIUM MOBILE"
+              width={112}
+              height={112}
               className="relative w-24 h-24 sm:w-28 sm:h-28 rounded-3xl object-cover border-2 border-cyan-300/40 shadow-2xl"
             />
           </div>

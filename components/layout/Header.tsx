@@ -1,12 +1,13 @@
 'use client';
 import { useState, useRef, useEffect } from 'react';
 import Link from 'next/link';
-import { Bell, Palette, Globe, Megaphone, ArrowUpDown, ChevronDown, Store, Sparkles } from 'lucide-react';
+import { Bell, Palette, Globe, Megaphone, ArrowUpDown, ChevronDown, Store, Sparkles, Music } from 'lucide-react';
 import { useAuth } from '@/context/AuthContext';
 import { useStoreTheme } from '@/context/StoreThemeContext';
 import StoreThemeModal from '@/components/store/StoreThemeModal';
 import StoreAdsManagerModal from '@/components/store/StoreAdsManagerModal';
 import CatalogOrderModal from '@/components/store/CatalogOrderModal';
+import StoreMusicManagerModal from '@/components/store/StoreMusicManagerModal';
 import Image from 'next/image';
 
 interface HeaderProps {
@@ -21,6 +22,7 @@ export default function Header({ title, subtitle, actions }: HeaderProps) {
   const [themeModalOpen, setThemeModalOpen] = useState(false);
   const [adsModalOpen, setAdsModalOpen] = useState(false);
   const [orderModalOpen, setOrderModalOpen] = useState(false);
+  const [musicModalOpen, setMusicModalOpen] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
   const menuRef = useRef<HTMLDivElement>(null);
 
@@ -126,6 +128,23 @@ export default function Header({ title, subtitle, actions }: HeaderProps) {
                       <p className="text-[10px] text-gray-400">Ordenar artículos donde quieras</p>
                     </div>
                   </button>
+
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setMenuOpen(false);
+                      setMusicModalOpen(true);
+                    }}
+                    className="w-full text-left px-3.5 py-2.5 text-xs font-semibold text-gray-700 hover:bg-violet-50 hover:text-violet-700 flex items-center gap-2.5 transition cursor-pointer"
+                  >
+                    <div className="w-7 h-7 rounded-lg bg-violet-100 text-violet-600 flex items-center justify-center shrink-0">
+                      <Music size={14} />
+                    </div>
+                    <div>
+                      <p className="font-bold text-gray-900 leading-tight">🎵 Música Ambiental</p>
+                      <p className="text-[10px] text-gray-400">Subir y elegir música de la tienda</p>
+                    </div>
+                  </button>
                 </div>
 
                 <div className="py-1">
@@ -182,6 +201,10 @@ export default function Header({ title, subtitle, actions }: HeaderProps) {
       <CatalogOrderModal
         isOpen={orderModalOpen}
         onClose={() => setOrderModalOpen(false)}
+      />
+      <StoreMusicManagerModal
+        isOpen={musicModalOpen}
+        onClose={() => setMusicModalOpen(false)}
       />
     </>
   );

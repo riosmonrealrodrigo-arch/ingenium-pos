@@ -124,6 +124,8 @@ export default function LoginPage() {
             <img
               src="/images/logo.jpg"
               alt="INGENIUM MOBILE"
+              width={80}
+              height={80}
               className="relative w-20 h-20 rounded-2xl object-cover border-2 border-cyan-300/30 shadow-2xl"
             />
           </Link>

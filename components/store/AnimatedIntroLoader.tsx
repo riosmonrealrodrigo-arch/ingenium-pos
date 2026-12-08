@@ -64,6 +64,8 @@ export default function AnimatedIntroLoader() {
           <img
             src="/images/logo.jpg"
             alt="INGENIUM MOBILE"
+            width={96}
+            height={96}
             className="relative w-24 h-24 rounded-2xl object-cover border-2 border-cyan-300/40 shadow-2xl"
           />
 

@@ -18,6 +18,8 @@ export default function Footer({ className = '' }: FooterProps) {
               <img
                 src="/images/logo.jpg"
                 alt="INGENIUM MOBILE"
+                width={44}
+                height={44}
                 className="w-9 h-9 sm:w-11 sm:h-11 rounded-xl sm:rounded-2xl object-cover border border-white/20 shadow-md"
               />
               <div>

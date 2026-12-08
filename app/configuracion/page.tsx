@@ -7,13 +7,14 @@ import { supabase } from '@/lib/supabase';
 import Sidebar from '@/components/layout/Sidebar';
 import BottomNav from '@/components/layout/BottomNav';
 import Header from '@/components/layout/Header';
-import { Save, Check, Printer, ChevronRight, Palette, RotateCcw, AlertTriangle, Trash2, X, RefreshCw, ArrowUpDown, Megaphone } from 'lucide-react';
+import { Save, Check, Printer, ChevronRight, Palette, RotateCcw, AlertTriangle, Trash2, X, RefreshCw, ArrowUpDown, Megaphone, Music } from 'lucide-react';
 import Link from 'next/link';
 import { useStoreTheme } from '@/context/StoreThemeContext';
 import StoreThemeModal from '@/components/store/StoreThemeModal';
 import ProductReviewsManager from '@/components/admin/ProductReviewsManager';
 import CatalogOrderModal from '@/components/store/CatalogOrderModal';
 import StoreAdsManagerModal from '@/components/store/StoreAdsManagerModal';
+import StoreMusicManagerModal from '@/components/store/StoreMusicManagerModal';
 
 export default function ConfiguracionPage() {
   const { profile, business, loading } = useAuth();
@@ -25,6 +26,7 @@ export default function ConfiguracionPage() {
   const [themeModalOpen, setThemeModalOpen] = useState(false);
   const [orderModalOpen, setOrderModalOpen] = useState(false);
   const [adsModalOpen, setAdsModalOpen] = useState(false);
+  const [musicModalOpen, setMusicModalOpen] = useState(false);
   const [form, setForm] = useState({ name: '', address: '', phone: '', email: '', currency: '$ MXN', tax_rate: '16' });
 
   // Reset modal state
@@ -200,6 +202,31 @@ export default function ConfiguracionPage() {
             </div>
           </button>
 
+          {/* Quick link to Store Ambient Music Manager */}
+          <button
+            type="button"
+            onClick={() => setMusicModalOpen(true)}
+            className="w-full flex items-center justify-between p-4 bg-gradient-to-r from-violet-50 via-purple-50 to-indigo-50 border border-violet-200/80 rounded-2xl hover:border-violet-400 transition group shadow-sm text-left cursor-pointer"
+          >
+            <div className="flex items-center gap-3 min-w-0">
+              <div className="w-10 h-10 rounded-xl bg-gradient-to-tr from-violet-600 to-indigo-600 text-white flex items-center justify-center shadow-md shrink-0">
+                <Music size={20} />
+              </div>
+              <div className="min-w-0">
+                <p className="font-bold text-gray-900 text-sm group-hover:text-violet-800 transition">
+                  Música Ambiental de la Tienda Web
+                </p>
+                <p className="text-xs text-gray-500 truncate">
+                  Carga canciones MP3/audio desde tu equipo o por enlace y elige cuál suena para ambientar
+                </p>
+              </div>
+            </div>
+            <div className="flex items-center gap-1 text-xs font-bold text-violet-800 shrink-0 ml-2">
+              <span>Configurar</span>
+              <ChevronRight size={16} />
+            </div>
+          </button>
+
           {/* Quick link to ticket format settings */}
           <Link
             href="/configuracion/tickets"
@@ -336,6 +363,10 @@ export default function ConfiguracionPage() {
       <StoreAdsManagerModal
         isOpen={adsModalOpen}
         onClose={() => setAdsModalOpen(false)}
+      />
+      <StoreMusicManagerModal
+        isOpen={musicModalOpen}
+        onClose={() => setMusicModalOpen(false)}
       />
 
       {/* Safety Confirmation Modal for Reset */}

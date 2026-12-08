@@ -434,6 +434,8 @@ export default function ProductoDetalleTiendaPage() {
               <img
                 src="/images/logo.jpg"
                 alt="INGENIUM MOBILE"
+                width={40}
+                height={40}
                 className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl object-cover border border-cyan-400/30 shrink-0"
               />
               <div className="min-w-0">

@@ -7,7 +7,7 @@ import {
   LayoutDashboard, ShoppingCart, Package, Warehouse,
   ClipboardList, Users, BarChart2, Settings, LogOut, Store,
   MessageSquare, Globe, Wrench, Sparkles, Palette, Check, X,
-  Megaphone, ArrowUpDown
+  Megaphone, ArrowUpDown, Music
 } from 'lucide-react';
 import { useAuth } from '@/context/AuthContext';
 import { useStoreTheme, STORE_THEMES } from '@/context/StoreThemeContext';
@@ -15,6 +15,7 @@ import WelcomeScreen from '@/components/WelcomeScreen';
 import StoreThemeModal from '@/components/store/StoreThemeModal';
 import StoreAdsManagerModal from '@/components/store/StoreAdsManagerModal';
 import CatalogOrderModal from '@/components/store/CatalogOrderModal';
+import StoreMusicManagerModal from '@/components/store/StoreMusicManagerModal';
 
 const navItems = [
   { href: '/dashboard', label: 'Dashboard', icon: LayoutDashboard },
@@ -37,6 +38,7 @@ export default function Sidebar() {
   const [themeModalOpen, setThemeModalOpen] = useState(false);
   const [adsModalOpen, setAdsModalOpen] = useState(false);
   const [orderModalOpen, setOrderModalOpen] = useState(false);
+  const [musicModalOpen, setMusicModalOpen] = useState(false);
   const [unreadCount, setUnreadCount] = useState(0);
 
   useEffect(() => {
@@ -66,6 +68,8 @@ export default function Sidebar() {
           <img
             src="/images/logo.jpg"
             alt="INGENIUM MOBILE"
+            width={32}
+            height={32}
             className="w-8 h-8 rounded-xl object-cover border border-cyan-300/30 shadow-md shrink-0"
           />
           <div className="min-w-0">
@@ -139,6 +143,16 @@ export default function Sidebar() {
               </div>
             </button>
 
+            <button
+              onClick={() => setMusicModalOpen(true)}
+              className="w-full flex items-center justify-between px-2 py-1.5 rounded-lg text-[10.5px] font-semibold text-violet-200 hover:text-white hover:bg-violet-500/20 border border-violet-400/30 transition cursor-pointer"
+            >
+              <div className="flex items-center gap-1.5 truncate">
+                <Music size={13} className="text-violet-300 shrink-0" />
+                <span className="truncate">Música Web</span>
+              </div>
+            </button>
+
             <Link
               href="/tienda"
               target="_blank"
@@ -188,6 +202,10 @@ export default function Sidebar() {
       <CatalogOrderModal
         isOpen={orderModalOpen}
         onClose={() => setOrderModalOpen(false)}
+      />
+      <StoreMusicManagerModal
+        isOpen={musicModalOpen}
+        onClose={() => setMusicModalOpen(false)}
       />
 
       {/* Welcome Screen Modal */}

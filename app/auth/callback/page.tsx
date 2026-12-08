@@ -81,6 +81,8 @@ export default function AuthCallback() {
       <img
         src="/images/logo.jpg"
         alt="INGENIUM MOBILE"
+        width={80}
+        height={80}
         className="w-20 h-20 rounded-2xl object-cover border-2 border-cyan-300/30 animate-pulse shadow-2xl"
       />
       <div className="flex items-center gap-2 text-xs font-bold text-blue-200">

@@ -9,6 +9,7 @@ import { StoreThemeProvider } from '@/context/StoreThemeContext';
 import OfflineNoticeModal from '@/components/OfflineNoticeModal';
 import AdminNotificationSystem from '@/components/admin/AdminNotificationSystem';
 import StoreSoundEffects from '@/components/store/StoreSoundEffects';
+import StorefrontMusicPlayer from '@/components/store/StorefrontMusicPlayer';
 
 export const viewport: Viewport = {
   themeColor: '#1e3a5f',
@@ -42,6 +43,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                     <OfflineNoticeModal />
                     <AdminNotificationSystem />
                     <StoreSoundEffects />
+                    <StorefrontMusicPlayer />
                     {children}
                   </StoreThemeProvider>
                 </ClientProvider>

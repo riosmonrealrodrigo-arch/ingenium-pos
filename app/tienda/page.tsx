@@ -304,6 +304,8 @@ export default function TiendaPage() {
             <img
               src="/images/logo.jpg"
               alt="INGENIUM MOBILE"
+              width={44}
+              height={44}
               className="w-9 h-9 sm:w-11 sm:h-11 rounded-xl object-cover shadow-xs border border-cyan-400/30 group-hover:scale-105 transition"
             />
             <div>
